@@ -14,17 +14,24 @@
 
 // Make balance private. Then finish the three methods.
 class Wallet {
-  balance = 0;
+  private balance = 0;
 
-  deposit(amount: number): void {}
+  deposit(amount: number): void {
+    this.balance = amount + this.balance;
+  }
 
   // returns false and changes nothing when there is not enough money
   withdraw(amount: number): boolean {
-    return false;
+    if (amount > this.balance){
+      return false;
+    }
+    this.balance = this.balance - amount
+    return true;
   }
 
   getBalance(): number {
-    return 0;
+    
+    return this.balance;
   }
 }
 

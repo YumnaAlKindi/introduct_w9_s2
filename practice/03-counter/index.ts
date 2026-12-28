@@ -13,6 +13,23 @@
 
 // Write the class Counter here.
 
+class Counter{
+    //properties
+    value: number;
+
+    constructor(start: number = 0){ //can avoid the type here just start = 0
+        this.value = start;
+    }
+
+    increment(): void{ //mostly no need to write void
+        this.value++
+    }
+
+    reset(){
+        this.value = 0
+    }
+}
+
 const likes = new Counter();
 const views = new Counter(10);
 

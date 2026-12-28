@@ -14,7 +14,7 @@ class Greeter {
   constructor(private name: string) {}
 
   // This method loses "this" when it is passed as a callback. Fix it.
-  greet() {
+  greet = (): void => {
     console.log("Hello, " + this.name);
   }
 }

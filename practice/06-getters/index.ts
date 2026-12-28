@@ -23,6 +23,14 @@ class Cart {
   }
 
   // Write the getters count and total here.
+
+  get count(){
+    return this.items.length;
+  }
+
+  get total(){
+    return this.items.reduce((sum, t) => sum + t.price, 0)
+  }
 }
 
 const cart = new Cart();

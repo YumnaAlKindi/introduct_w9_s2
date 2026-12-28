@@ -12,6 +12,15 @@
 
 // Write the class User here.
 
+class User{
+  constructor(readonly id: number, public name:string){}
+
+  rename(newName: string){
+    this.name = newName;
+
+  }
+}
+
 const user = new User(1, "Ana");
 
 user.rename("Anna");

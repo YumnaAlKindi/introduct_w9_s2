@@ -1,0 +1,4 @@
+- class is a template for an object
+- In angular components and services are classes
+- constructor --> a default method for everyclass that is called when making a new class
+- 

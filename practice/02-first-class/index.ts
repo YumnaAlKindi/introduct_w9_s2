@@ -14,6 +14,25 @@
 
 // Write the class Book here.
 
+class Book {
+
+    //defining properties
+    title:string;
+    author: string;
+
+    //constructor
+    constructor(title:string, author:string){
+        this.title = title;
+        this.author = author;
+    }
+
+    //methods
+    describe(){
+        return `${this.title} By ${this.author}`
+    }
+
+}
+
 const first = new Book("Dune", "Frank Herbert");
 const second = new Book("Emma", "Jane Austen");
 

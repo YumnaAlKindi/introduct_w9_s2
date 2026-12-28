@@ -19,6 +19,31 @@ interface Todo {
 
 // Write the class TodoList here.
 
+class TodoList{
+
+  constructor(private arr: Todo[] = [], private nextId:number = 0){}
+
+  add(title: string){
+    this.arr.push({title, done: false, id:this.nextId})
+    this.nextId++
+  }
+
+  toggle(id: number){
+    //const foundTodo = this.arr.filter((todo)=> todo.id === id)[0]; --> another way to do the task
+    const foundTodo = this.arr[id];
+    foundTodo.done = !foundTodo.done;
+  }
+
+  get remaining(){
+    return this.arr.filter((t => !t.done)).length
+  } 
+
+  get all(){
+    return this.arr;
+  }
+
+}
+
 const list = new TodoList();
 list.add("Learn classes");
 list.add("Do homework");
