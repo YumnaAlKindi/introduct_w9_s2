@@ -16,6 +16,36 @@
 
 // Write the class BankAccount here.
 
+class BankAccount{
+    private money = 0;
+    private operations = 0;
+
+    constructor( public readonly owner: string){
+    }
+
+    deposit(amount: number): void{
+        this.money += amount;
+        this.operations++;
+    }
+
+    withdraw(amount: number): boolean{
+        if (amount > this.money){return false}
+
+        this.money = this.money - amount
+        this.operations++
+        return true 
+
+    }
+
+    get balance(): number {
+        return this.money
+    }
+
+    get operations(): number{
+        return this.operations
+    }
+}
+
 const account = new BankAccount("Ana");
 
 account.deposit(50);
